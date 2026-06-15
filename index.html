@@ -1,0 +1,174 @@
+# web-intro-lab-6.5
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editor 5: Tài Liệu README Dự Án</title>
+  <style>
+    /* TODO: Thêm CSS nội bộ để định dạng trang tài liệu theo phong cách GitHub Markdown */
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f6f8fa;
+      color: #24292f;
+      margin: 0;
+      padding: 0;
+    }
+    
+    /* Khung bọc tài liệu giả lập giao diện hiển thị trên GitHub */
+    .readme-container {
+      max-width: 850px;
+      margin: 40px auto;
+      background-color: #ffffff;
+      padding: 45px;
+      border: 1px solid #d0d7de;
+      border-radius: 6px;
+      box-shadow: 0 3px 6px rgba(140,149,159,0.1);
+    }
+
+    /* Tiêu đề file README.md */
+    .readme-header {
+      border-bottom: 1px solid #d0d7de;
+      padding-bottom: 10px;
+      margin-bottom: 24px;
+    }
+    .readme-header h1 {
+      font-size: 2rem;
+      margin: 0;
+      color: #0969da;
+    }
+    .file-badge {
+      font-size: 0.75rem;
+      background-color: #ddf4ff;
+      color: #0969da;
+      padding: 3px 8px;
+      border-radius: 12px;
+      font-weight: 600;
+      vertical-align: middle;
+    }
+
+    /* Tiêu đề các mục lớn */
+    h2 {
+      font-size: 1.5rem;
+      border-bottom: 1px solid #d0d7de;
+      padding-bottom: 6px;
+      margin-top: 24px;
+      margin-bottom: 16px;
+      color: #24292f;
+    }
+
+    p, ul, ol {
+      margin-top: 0;
+      margin-bottom: 16px;
+    }
+
+    ul, ol {
+      padding-left: 2em;
+    }
+
+    li {
+      margin-bottom: 4px;
+    }
+
+    /* Định dạng hiển thị cấu trúc thư mục và khối code lệnh */
+    pre {
+      background-color: #f6f8fa;
+      padding: 16px;
+      font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace;
+      font-size: 85%;
+      line-height: 1.45;
+      border-radius: 6px;
+      overflow: auto;
+      border: 1px solid #d0d7de;
+    }
+
+    code {
+      background-color: rgba(175,184,193,0.2);
+      padding: 0.2em 0.4em;
+      border-radius: 6px;
+      font-family: monospace;
+      font-size: 85%;
+    }
+
+    pre code {
+      background-color: transparent;
+      padding: 0;
+      font-size: 100%;
+    }
+
+    /* Định dạng liên kết URL */
+    .web-link {
+      color: #0969da;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .web-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <main class="readme-container">
+    
+    <div class="readme-header">
+      <h1>📄 README.md <span class="file-badge">Documentation</span></h1>
+    </div>
+
+    <section>
+      <h2>1. 🎯 Mục tiêu dự án (Project Objectives)</h2>
+      <p>Dự án này được xây dựng nhằm thiết lập một website tĩnh đa trang (Multi-page Website) chuẩn hóa về mặt cấu trúc. Mục tiêu cốt lõi bao gồm:</p>
+      <ul>
+        <li>Áp dụng các thẻ ngữ nghĩa <strong>Semantic HTML5</strong> để tối ưu hóa SEO và tăng tính mạch lạc của mã nguồn.</li>
+        <li>Xây dựng hệ thống menu điều hướng chung đồng nhất giúp người dùng di chuyển mượt mà giữa các trang.</li>
+        <li>Quản lý và đồng bộ mã nguồn chặt chẽ thông qua hệ thống Git và phát hành sản phẩm lên môi trường Internet thực tế.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. 📁 Cấu trúc thư mục (Directory Tree)</h2>
+      <p>Hệ thống tệp tin trong kho lưu trữ (repository) được sắp xếp một cách khoa học theo sơ đồ cây dưới đây:</p>
+      <pre><code>my-web-project/
+├── css/
+│   └── style.css          # Tệp tin định dạng giao diện tập trung
+├── images/
+│   └── screenshot.png     # Hình ảnh minh họa cho bài viết
+├── index.html             # Trang chủ (Điểm đón truy cập mặc định)
+├── gioi-thieu.html        # Trang giới thiệu thông tin và kỹ năng
+├── lien-he.html           # Trang liên hệ chứa biểu mẫu điền dữ liệu
+└── README.md              # Tệp tin hướng dẫn này</code></pre>
+    </section>
+
+    <section>
+      <h2>3. 🚀 Cách khởi chạy dự án (How to Run)</h2>
+      <p>Để kiểm tra và chạy thử nghiệm dự án này dưới máy tính cục bộ (Local Machine), bạn thực hiện theo các bước sau:</p>
+      <ol>
+        <li>Tải mã nguồn về máy hoặc sử dụng lệnh <code>git clone &lt;url-repo&gt;</code> để tải kho lưu trữ.</li>
+        <li>Truy cập vào thư mục gốc của dự án mang tên <code>my-web-project/</code>.</li>
+        <li>Nhấp đúp chuột vào tệp tin <code>index.html</code> để mở trang chủ trực tiếp bằng các trình duyệt phổ biến (Chrome, Edge, Firefox).</li>
+        <li>Sử dụng thanh menu ở đầu trang để kiểm tra tính năng chuyển hướng qua lại giữa các trang con.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>4. 🌐 Đường link kết quả (GitHub Pages)</h2>
+      <p>Dự án hiện đã được biên dịch tự động và xuất bản trực tuyến. Bạn có thể truy cập hai đường dẫn độc lập dưới đây để tiến hành chấm điểm và kiểm thử:</p>
+      <ul>
+        <li><strong>Link Kho lưu trữ mã nguồn (GitHub Repo):</strong> 
+          <a href="https://github.com/username/my-web-project" class="web-link" target="_blank">https://github.com/username/my-web-project</a>
+        </li>
+        <li><strong>Link Giao diện chạy thực tế (GitHub Pages):</strong> 
+          <a href="https://username.github.io/my-web-project/" class="web-link" target="_blank">https://username.github.io/my-web-project/</a>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <script>
+    console.log("Tài liệu README cấu trúc HTML đã được tải thành công!");
+  </script>
+
+</body>
+</html>
